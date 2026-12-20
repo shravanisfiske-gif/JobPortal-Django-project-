@@ -1,0 +1,8 @@
+venv_jobportal/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+.vscode/
+media/
+staticfiles/
